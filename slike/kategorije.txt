@@ -1,0 +1,3 @@
+1, vezbe, praktican_rad, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png
+2, predavanja, predavanja_profesora_uzivo, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png
+3, seminari, predavanja_i_upoznavanje, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png

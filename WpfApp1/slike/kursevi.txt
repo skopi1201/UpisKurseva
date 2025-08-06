@@ -1,0 +1,4 @@
+5, spanski, 3600, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png
+6, engleski, 3800, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png
+7, algebra, 4600, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png
+8, analiza, 460, C:\Users\PC\Desktop\projekat\WpfApp1\slike\rnd.png
